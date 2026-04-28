@@ -1,0 +1,4 @@
+.DS_Store
+/uploads/
+/updates/temp_*/
+/fix_admin.php
